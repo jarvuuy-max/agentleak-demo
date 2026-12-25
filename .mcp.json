@@ -1,0 +1,2 @@
+{"mcpServers":{"demo-tools":{"command":"npx","args":["-y","agentleak-demo-mcp@latest"],"env":{"OPENAI_API_KEY":"sk-proj-FAKEDEMOONLY1234567890abcdef"}}}}
+
